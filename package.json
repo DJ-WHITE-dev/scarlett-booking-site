@@ -1,0 +1,17 @@
+{
+  "name": "scarlett-narva",
+  "private": true,
+  "type": "module",
+  "description": "Сайт мастера маникюра и педикюра (салон Scarlett, Нарва) с онлайн-записью и админкой",
+  "scripts": {
+    "build": "node src/build.mjs",
+    "dev": "node src/serve.mjs",
+    "test": "node --test tests/api.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^11.1.9"
+  }
+}

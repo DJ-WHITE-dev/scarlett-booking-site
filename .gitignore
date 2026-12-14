@@ -1,0 +1,17 @@
+# Зависимости и служебные папки
+node_modules/
+.netlify/
+
+# Локальные данные записи (эмулятор Netlify Blobs) — в репозиторий не попадают
+.netlify-local/
+
+# Настройки локальных инструментов
+.claude/
+.vscode/
+.idea/
+
+# Мусор операционных систем и логи
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log

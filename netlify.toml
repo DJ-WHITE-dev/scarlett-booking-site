@@ -1,0 +1,11 @@
+# Настройки Netlify: сборка страниц, папка сайта и серверные функции (запись и админка)
+[build]
+  command = "node src/build.mjs"
+  publish = "site"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"

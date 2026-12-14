@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://scarlett-narva.netlify.app/</loc>
+    <lastmod>2026-11-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scarlett-narva.netlify.app/"/>
+    <xhtml:link rel="alternate" hreflang="et" href="https://scarlett-narva.netlify.app/et/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scarlett-narva.netlify.app/"/>
+  </url>
+  <url>
+    <loc>https://scarlett-narva.netlify.app/ceny/</loc>
+    <lastmod>2026-11-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scarlett-narva.netlify.app/ceny/"/>
+    <xhtml:link rel="alternate" hreflang="et" href="https://scarlett-narva.netlify.app/et/hinnad/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scarlett-narva.netlify.app/ceny/"/>
+  </url>
+  <url>
+    <loc>https://scarlett-narva.netlify.app/et/</loc>
+    <lastmod>2026-11-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scarlett-narva.netlify.app/"/>
+    <xhtml:link rel="alternate" hreflang="et" href="https://scarlett-narva.netlify.app/et/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scarlett-narva.netlify.app/"/>
+  </url>
+  <url>
+    <loc>https://scarlett-narva.netlify.app/et/hinnad/</loc>
+    <lastmod>2026-11-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scarlett-narva.netlify.app/ceny/"/>
+    <xhtml:link rel="alternate" hreflang="et" href="https://scarlett-narva.netlify.app/et/hinnad/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scarlett-narva.netlify.app/ceny/"/>
+  </url>
+</urlset>

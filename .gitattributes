@@ -1,0 +1,10 @@
+# Единые переводы строк (LF) во всех текстовых файлах — одинаково на Windows и на Netlify
+* text=auto eol=lf
+
+# Двоичные файлы не трогаем
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.ico binary
+*.woff2 binary

@@ -1,0 +1,20 @@
+# Заголовки ответов Netlify (файл работает и при загрузке через Netlify Drop)
+
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: SAMEORIGIN
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+
+# Шрифты не меняются — кешируем на год
+/assets/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Картинки — на неделю
+/assets/img/*
+  Cache-Control: public, max-age=604800
+
+# Админка не индексируется и не кешируется
+/admin/*
+  X-Robots-Tag: noindex, nofollow
+  Cache-Control: no-cache
